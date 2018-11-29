@@ -3,7 +3,9 @@ If you heard about testing your assumptions would be like this testing pyramid:
 
 ![screenshot 2018-11-29 14 17 20](https://user-images.githubusercontent.com/17232450/49225567-b041de80-f3e4-11e8-84a9-00f89485fe5a.png)
 
-but here is what really going no JS Testing world.
-
+however, here is what going no JS Testing world.
 
 ![screenshot 2018-11-29 14 18 01](https://user-images.githubusercontent.com/17232450/49225566-b041de80-f3e4-11e8-8a42-fbfa4e09eea1.png)
+
+what is our starting target about to test if our components and Modules in AW UI are showing correctly or not, that why we need E2E testing . to achieve this goal we need web driver.
+`"E2E test won't tell what failed exactly; it just tells that sth is wrong with our application." `
