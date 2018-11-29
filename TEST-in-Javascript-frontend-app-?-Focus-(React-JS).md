@@ -20,4 +20,4 @@ what is our starting target about to test if our components and Modules in AW UI
 
 
 
-RESOURSE : **https://www.youtube.com/watch?v=veb-xTGZulY**
+Resource : **https://www.youtube.com/watch?v=veb-xTGZulY**
